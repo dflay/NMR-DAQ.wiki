@@ -38,5 +38,5 @@ In a terminal, type:
 8. Click: Plot Data (shows plots of data)
 
 ## Notes
-- To choose a configuration, in the GUI select "Import Configuration..."; this will open a new window where you can choose a preset configuration (frequency synthesizer voltages and frequencies, FPGA timing sequences) to fill in the fields in the GUI.  This is the easiest way to get started with proper settings. 
+- To choose a configuration, in the GUI select **Import Configuration...**; this will open a new window where you can choose a preset configuration (frequency synthesizer voltages and frequencies, FPGA timing sequences) to fill in the fields in the GUI.  This is the easiest way to get started with proper settings. 
 
