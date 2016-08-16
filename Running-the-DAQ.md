@@ -12,7 +12,7 @@ In a terminal, type:
 
 1. cd NMR-DAQ
 2. python gui.py (creates a new window)
-3. Useful to import configuration to avoid implementing all values from scratch
+3. Import a configuration using the **Import Configuration...** button; this will open a new window where you can choose a preset configuration (frequency synthesizer voltages and frequencies, FPGA timing sequences) to fill in the fields in the GUI.  This is the easiest way to get started with proper settings.
 
 ## System Checkout 
 
@@ -36,7 +36,4 @@ In a terminal, type:
 6. Click: run
 7. Click: yes
 8. Click: Plot Data (shows plots of data)
-
-## Notes
-- To choose a configuration, in the GUI select **Import Configuration...**; this will open a new window where you can choose a preset configuration (frequency synthesizer voltages and frequencies, FPGA timing sequences) to fill in the fields in the GUI.  This is the easiest way to get started with proper settings. 
 
