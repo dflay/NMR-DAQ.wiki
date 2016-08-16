@@ -1,6 +1,4 @@
-# Procedure for running the data acquisition system: 
-
-## Power up:
+# Power up
 1. Turn on VME
 2. 5,12,24 V power supply
 3. 5 V power supply (lower unit)
@@ -8,7 +6,7 @@
 5. Function generator
 6. Clock generator (on top of rack)
 
-## Configure
+# Configure
 
 In a terminal, type: 
 
@@ -16,7 +14,7 @@ In a terminal, type:
 2. python gui.py (creates a new window)
 3. Useful to import configuration to avoid implementing all values from scratch
 
-## System Checkout 
+# System Checkout 
 
 1. Take noise data
 2. Disable TOMCO with switch on power amplifier
