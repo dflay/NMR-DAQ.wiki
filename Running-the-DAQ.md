@@ -20,20 +20,18 @@ In a terminal, type:
 2. Disable TOMCO with switch on power amplifier
 3. FPGA timing: disable TOMCO for noise run 
 4. Digitizer: (the number of pulses refers to the total for all connected probes)
-5. Utilities: set delay time to 2 sec.  
-6. Click: Apply configuration
-7. Click: run 
-8. Click: yes
-9. Click: plot data (shows plots of data)
+5. Utilities: set delay time to 1 or 2 sec.  
+6. Click: run 
+7. Click: yes
+8. Click: plot data (shows plots of data)
 
 ## Take data
 
 1. Enable TOMCO with switch on power amplifier
 2. FPGA timing: enable TOMCO for data run
 3. Digitizer (the number of pulses refers to the total for all connected probes)
-4. Utilities: set delay time of 2s
-5. Click: Apply configuration
-6. Click: run
-7. Click: yes
-8. Click: Plot Data (shows plots of data)
+4. Utilities: set delay time of 1 or 2s
+5. Click: run
+6. Click: yes
+7. Click: Plot Data (shows plots of data)
 
