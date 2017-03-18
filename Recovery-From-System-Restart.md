@@ -1,6 +1,6 @@
 # Introduction
 
-If the computer needs to be restarted (e.g., updates), then a few scripts need to be run in order to properly operate the DAQ.  
+If the computer needs to be restarted (e.g., software updates), then a few scripts need to be run in order to properly operate the DAQ.  
 
 # Procedure 
 
