@@ -3,8 +3,7 @@
 2. 5,12,24 V power supply
 3. 5 V power supply (lower unit)
 4. Power amplifier (TOMCO)
-5. Function generator
-6. Clock generator (on top of rack)
+5. Function generators (two SG382 units; turn on the top one first, then the bottom)
 
 ## Configure
 
