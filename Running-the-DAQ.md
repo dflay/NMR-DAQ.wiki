@@ -9,7 +9,7 @@
 
 In a terminal, type: 
 
-1. cd NMR-DAQ
+1. `cd NMR-DAQ`
 2. python gui.py (creates a new window)
 3. Import a configuration using the **Import Configuration...** button; this will open a new window where you can choose a preset configuration (frequency synthesizer voltages and frequencies, FPGA timing sequences) to fill in the fields in the GUI.  This is the easiest way to get started with proper settings.
 
