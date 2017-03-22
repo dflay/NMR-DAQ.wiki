@@ -1,7 +1,7 @@
 ## Power up
 1. Turn on VME
 2. 5,12,24 V power supply
-3. 5 V power supply (lower unit)
+3. 5 V power supply (lower unit) **WARNING**: This must **not** be set to more than 5 V!  Be careful. 
 4. Power amplifier (TOMCO)
 5. Function generators (two SG382 units; turn on the top one first, then the bottom)
 
