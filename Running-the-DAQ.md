@@ -21,7 +21,7 @@ In a terminal, type:
 5. Utilities: set delay time to 1 or 2 sec.  
 6. Click: run 
 7. Click: yes
-8. Click: plot data (shows plots of data)
+8. Click: Plot Data (shows plots of data)
 
 ## Take data
 
